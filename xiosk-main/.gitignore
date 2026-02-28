@@ -1,0 +1,11 @@
+config.json
+node_modules/
+package-lock.json
+
+# Deno compiled binaries
+xiosk
+xiosk.exe
+xiosk-*
+
+# Test files
+test.sh
