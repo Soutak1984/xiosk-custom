@@ -5,7 +5,7 @@ set -euo pipefail
 # This script fetches the latest XiOSK package and dispatches to the correct internal script.
 # 
 # Usage:
-# curl -sSL https://code.debs.io/xiosk/bootstrap.sh | sudo bash -s -- [command]
+# curl -sSL https://raw.githubusercontent.com/Soutak1984/xiosk-custom/refs/heads/main/xiosk-main/www/public/bootstrap.sh | sudo bash -s -- [command]
 
 # --- Configuration ---
 readonly XIOSK_REPO="Soutak1984/xiosk-custom"
